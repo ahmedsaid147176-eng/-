@@ -1,0 +1,6 @@
+{
+  "name": "العب مع عيلتك",
+  "description": "منصة ألعاب عائلية عربية تفاعلية للويب والأندرويد والآيفون: معلومات عامة، أسئلة العيلة، أتوبيس كومبليت، واعرف الفيلم المصري من الإيموجي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
